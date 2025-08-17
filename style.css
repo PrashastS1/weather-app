@@ -90,3 +90,52 @@ button:hover {
     0% { transform: rotate(0deg); }
     100% { transform: rotate(360deg); }
 }
+
+#weather-display {
+    min-height: 250px;
+    width: auto; /* Allow the container to grow */
+    max-width: 500px;
+}
+
+
+/* --- NEW: Styling for the multi-day forecast --- */
+.forecast-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+    margin-top: 25px;
+    padding-top: 15px;
+    border-top: 1px solid #eee;
+    flex-wrap: wrap; /* Allows cards to wrap on smaller screens */
+    gap: 10px; /* Adds space between cards */
+}
+
+.forecast-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 1; /* Allows cards to share space evenly */
+}
+
+.forecast-card .day-of-week {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.forecast-card .forecast-icon {
+    width: 50px;
+    height: 50px;
+}
+
+.forecast-card .forecast-temps {
+    margin-top: 5px;
+}
+
+.forecast-temps .temp-max {
+    font-weight: bold;
+}
+
+.forecast-temps .temp-min {
+    color: #666;
+}
