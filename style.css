@@ -1,0 +1,92 @@
+/* Previous styles remain the same... */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #f4f7f9;
+    padding-top: 20px;
+}
+
+#location-form {
+    margin: 20px 0;
+    display: flex;
+    align-items: center;
+}
+
+#location-input {
+    padding: 8px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin-right: 10px;
+}
+
+button {
+    padding: 8px 15px;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+#weather-display {
+    margin-top: 20px;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    background-color: white;
+    text-align: center;
+    width: 300px;
+    min-height: 250px; /* Give it a minimum height */
+    display: none;
+    justify-content: center; /* Center the loader */
+    align-items: center;    /* Center the loader */
+}
+
+#weather-display.visible {
+    display: flex; /* Use flex to easily center content */
+    flex-direction: column;
+}
+
+#weather-display h2 {
+    margin: 0 0 10px;
+}
+
+#weather-display .weather-icon {
+    width: 100px;
+    height: 100px;
+}
+
+#weather-display .temperature {
+    font-size: 2.5em;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+#weather-display .conditions {
+    font-size: 1.2em;
+    text-transform: capitalize;
+    color: #555;
+}
+
+/* --- NEW: Styling for the loading spinner --- */
+.loader {
+    border: 8px solid #f3f3f3; /* Light grey */
+    border-top: 8px solid #3498db; /* Blue */
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    animation: spin 1.5s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
